@@ -1,0 +1,6 @@
+
+SELECT priorytet, Osoby_id FROM notatki WHERE Osoby_id = 3 ORDER BY priorytet ASCLIMIT 1;
+
+SELECT nazwa, priorytet from notatki WHERE nazwa LIKE "%na%";
+
+SELECT imie, nazwa FROM notatki JOIN osoby ON notatki.id=osoby.id WHERE priorytet LIKE '5';
